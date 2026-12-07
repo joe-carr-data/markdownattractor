@@ -40,7 +40,7 @@ Newest first. One line each. Regenerated on every change under `docs/` by `scrip
 | 2026-09-22 | [adr/0004-phase2-vectors-embeddings-mcp.md](adr/0004-phase2-vectors-embeddings-mcp.md) | Status: **Accepted** · 2026-09-22 · Plan §5, §13 questions 1 and 3, §16 · Evidence: `docs/p… |
 | 2026-09-22 | [adr/0003-per-root-daemon-and-ipc.md](adr/0003-per-root-daemon-and-ipc.md) | Status: **Accepted** · 2026-09-22 · Plan §3.1, §13 question 4 · Evidence: `docs/plans/2026-0… |
 | 2026-09-22 | [adr/0001-worker-backend-claude-cli.md](adr/0001-worker-backend-claude-cli.md) | Status: **Accepted** · 2026-09-22 · Supersedes: — · Evidence: `docs/plans/2026-09-phase0-spi… |
-| 2026-12-07 | [reviews/codex/2026-12-07-windows-hidden-console.md](reviews/codex/2026-12-07-windows-hidden-console.md) | \| \| \| |
+| 2026-12-07 | [reviews/codex/2026-12-07-windows-hidden-console.md](reviews/codex/2026-12-07-windows-hidden-console.md) | \ |
 | 2026-11-23 | [reviews/codex/2026-11-23-mcp-start-bundle.md](reviews/codex/2026-11-23-mcp-start-bundle.md) | \ |
 | 2026-11-19 | [reviews/codex/2026-11-19-pr122-subscription-backend.md](reviews/codex/2026-11-19-pr122-subscription-backend.md) | Reviewer: Codex (`gpt-6.2-astra`, read-only). Scope: `git diff main...docs/subscription-backend` … |
 | 2026-11-18 | [reviews/codex/2026-11-18-mda-check-command.md](reviews/codex/2026-11-18-mda-check-command.md) | Reviewer: Codex (requested `gpt-6.2-astra`; it reports "GPT-6 Codex", exact variant unavailable; … |

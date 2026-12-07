@@ -4,13 +4,15 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.2.12] — 2026-12-07
+
 ### Fixed
 
 - **Windows: indexing no longer opens a console window per summary.** The daemon started with no console at all, so every `claude.exe` (Claude subscription backend) and `git.exe` it ran got a new, visible window. The daemon now starts with a hidden console of its own, and `claude` and `git` are started with `CREATE_NO_WINDOW` too.
 
 ### Security
 
-- `serde_json` 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650).
+- `serde_json` 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650), `cookie` 0.18.3 (RUSTSEC-2026-0594; mda sets no cookies), and `pin-project-lite` 0.2.19 (0.2.17 was yanked).
 
 ## [0.2.11] — 2026-11-23
 
