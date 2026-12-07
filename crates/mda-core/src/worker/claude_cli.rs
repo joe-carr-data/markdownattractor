@@ -160,6 +160,10 @@ impl ClaudeCli {
             .stdout(Stdio::piped())
             .stderr(Stdio::piped())
             .kill_on_drop(true);
+        // `claude.exe` is a console program: without this, a parent with no console of its
+        // own (an older daemon, an MCP client) makes Windows open a visible window per call.
+        #[cfg(windows)]
+        cmd.creation_flags(crate::CREATE_NO_WINDOW);
         // A worker spawned from inside a Claude Code session must not look like a nested one.
         for (key, _) in std::env::vars_os() {
             let k = key.to_string_lossy();

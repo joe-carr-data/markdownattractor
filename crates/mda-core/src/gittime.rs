@@ -83,6 +83,12 @@ struct Output {
 /// repository's configuration, a fixed locale, and none of the environment variables that redirect git to another repository or index.
 fn base(dir: &Path) -> Command {
     let mut cmd = Command::new("git");
+    // `git.exe` is a console program: never let it open a window (see `CREATE_NO_WINDOW`).
+    #[cfg(windows)]
+    {
+        use std::os::windows::process::CommandExt;
+        cmd.creation_flags(crate::CREATE_NO_WINDOW);
+    }
     cmd.arg("-C")
         .arg(dir)
         .args(["--no-optional-locks", "--literal-pathspecs", "-c", "core.quotepath=off"])

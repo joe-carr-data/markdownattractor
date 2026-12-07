@@ -64,3 +64,8 @@ pub use error::{Error, Result};
 
 /// Crate version, for `mda --version` and for stamping cards with provenance.
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
+
+/// Windows process-creation flag `CREATE_NO_WINDOW`: the child gets a console that is never
+/// shown. Every console program mda starts on Windows (the daemon, `claude.exe`, `git.exe`)
+/// is spawned with it, so indexing never opens a window. Unused on other platforms.
+pub const CREATE_NO_WINDOW: u32 = 0x0800_0000;
