@@ -4,8 +4,8 @@ Newest first. One line each. Regenerated on every change under `docs/` by `scrip
 
 | Date | Doc | What it is |
 |---|---|---|
-| 2026-11-23 | [STATUS.md](STATUS.md) | **T0.** Current phase, active plan, done/next/blockers. Read this first. |
-| 2026-11-23 | [aha.md](aha.md) | **T1.** Dated one-liners of things learned the hard way. |
+| 2026-12-07 | [STATUS.md](STATUS.md) | **T0.** Current phase, active plan, done/next/blockers. Read this first. |
+| 2026-12-07 | [aha.md](aha.md) | **T1.** Dated one-liners of things learned the hard way. |
 | 2026-11-23 | [plans/2026-11-mcp-registry.md](plans/2026-11-mcp-registry.md) | Status: active, 2026-11-23 (owner: "go registry"). Deadline Thu 2026-11-26; if not green with its… |
 | 2026-11-18 | [plans/2026-11-v0.3-clear-advantage.md](plans/2026-11-v0.3-clear-advantage.md) | Owner's objective (2026-11-15): "create a project that beats any existing solution and provide cl… |
 | 2026-11-18 | [plans/2026-11-growth-launch.md](plans/2026-11-growth-launch.md) | Date: 2026-11-10. Owner: Joe Carr. Status: proposed, awaiting the owner's go. |
@@ -40,6 +40,7 @@ Newest first. One line each. Regenerated on every change under `docs/` by `scrip
 | 2026-09-22 | [adr/0004-phase2-vectors-embeddings-mcp.md](adr/0004-phase2-vectors-embeddings-mcp.md) | Status: **Accepted** · 2026-09-22 · Plan §5, §13 questions 1 and 3, §16 · Evidence: `docs/p… |
 | 2026-09-22 | [adr/0003-per-root-daemon-and-ipc.md](adr/0003-per-root-daemon-and-ipc.md) | Status: **Accepted** · 2026-09-22 · Plan §3.1, §13 question 4 · Evidence: `docs/plans/2026-0… |
 | 2026-09-22 | [adr/0001-worker-backend-claude-cli.md](adr/0001-worker-backend-claude-cli.md) | Status: **Accepted** · 2026-09-22 · Supersedes: — · Evidence: `docs/plans/2026-09-phase0-spi… |
+| 2026-12-07 | [reviews/codex/2026-12-07-windows-hidden-console.md](reviews/codex/2026-12-07-windows-hidden-console.md) | \| \| \| |
 | 2026-11-23 | [reviews/codex/2026-11-23-mcp-start-bundle.md](reviews/codex/2026-11-23-mcp-start-bundle.md) | \ |
 | 2026-11-19 | [reviews/codex/2026-11-19-pr122-subscription-backend.md](reviews/codex/2026-11-19-pr122-subscription-backend.md) | Reviewer: Codex (`gpt-6.2-astra`, read-only). Scope: `git diff main...docs/subscription-backend` … |
 | 2026-11-18 | [reviews/codex/2026-11-18-mda-check-command.md](reviews/codex/2026-11-18-mda-check-command.md) | Reviewer: Codex (requested `gpt-6.2-astra`; it reports "GPT-6 Codex", exact variant unavailable; … |
@@ -88,11 +89,11 @@ Newest first. One line each. Regenerated on every change under `docs/` by `scrip
 | 2026-09-22 | [reviews/codex/2026-09-22-crates.md](reviews/codex/2026-09-22-crates.md) | \ |
 | 2026-09-22 | [reviews/codex/2026-09-22-benchmark-plan.md](reviews/codex/2026-09-22-benchmark-plan.md) | \ |
 | 2026-09-21 | [reviews/codex/2026-09-21-pre-mortem.md](reviews/codex/2026-09-21-pre-mortem.md) | **T2.** Codex (gpt-6-astra) pre-mortem on the plan: 11 findings, triage, resulting plan edits. |
+| 2026-12-07 | [handoffs/2026-11-23-0223-auto.md](handoffs/2026-11-23-0223-auto.md) | Written by scripts/dev/pre-compact.sh. Narrative part (doing / intent / next step) comes from /ha… |
 | 2026-11-22 | [handoffs/2026-11-21-2322-auto.md](handoffs/2026-11-21-2322-auto.md) | Written by scripts/dev/pre-compact.sh. Narrative part (doing / intent / next step) comes from /ha… |
 | 2026-11-19 | [handoffs/2026-11-19-1739-auto.md](handoffs/2026-11-19-1739-auto.md) | Written by scripts/dev/session-end.sh. Narrative part (doing / intent / next step) comes from /ha… |
 | 2026-11-19 | [handoffs/2026-11-19-1718-auto.md](handoffs/2026-11-19-1718-auto.md) | Written by scripts/dev/session-end.sh. Narrative part (doing / intent / next step) comes from /ha… |
 | 2026-11-19 | [handoffs/2026-11-19-1626-auto.md](handoffs/2026-11-19-1626-auto.md) | Written by scripts/dev/session-end.sh. Narrative part (doing / intent / next step) comes from /ha… |
-| 2026-11-19 | [handoffs/2026-11-19-1604-auto.md](handoffs/2026-11-19-1604-auto.md) | Written by scripts/dev/session-end.sh. Narrative part (doing / intent / next step) comes from /ha… |
 | 2026-11-23 | [launch/2026-11-launch-drafts.md](launch/2026-11-launch-drafts.md) | Status: **drafts**. Nothing here is posted; the owner alone posts (growth plan, Phase 2). Every n… |
 | 2026-11-23 | [guides/mcp-clients.md](guides/mcp-clients.md) | The Claude Code plugin is the easiest install, but the index is served by a plain MCP server (`md… |
 | 2026-11-22 | [benchmarks.md](benchmarks.md) | Numbers measured on this repository, never tuned to look good. Corpora are fixed before results a… |

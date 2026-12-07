@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Fixed
+
+- **Windows: indexing no longer opens a console window per summary.** The daemon started with no console at all, so every `claude.exe` (Claude subscription backend) and `git.exe` it ran got a new, visible window. The daemon now starts with a hidden console of its own, and `claude` and `git` are started with `CREATE_NO_WINDOW` too.
+
+### Security
+
+- `serde_json` 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650).
+
 ## [0.2.11] — 2026-11-23
 
 ### Security

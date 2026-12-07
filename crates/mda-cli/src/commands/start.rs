@@ -367,9 +367,13 @@ fn spawn_detached(root: &Path, log_dir: &Path) -> anyhow::Result<u32> {
     #[cfg(windows)]
     {
         use std::os::windows::process::CommandExt;
-        const DETACHED_PROCESS: u32 = 0x0000_0008;
+        // A hidden console of its own, not none: with `DETACHED_PROCESS` the daemon had no
+        // console, so every console program it started (`claude.exe` per summary, `git`)
+        // got a new, visible window. An unflagged child now inherits the hidden console by
+        // default; `claude` and `git` also pass `CREATE_NO_WINDOW` themselves. Its own
+        // console and process group keep Ctrl-C in this terminal from reaching it.
         const CREATE_NEW_PROCESS_GROUP: u32 = 0x0000_0200;
-        cmd.creation_flags(DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP);
+        cmd.creation_flags(mda_core::CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP);
         make_std_handles_non_inheritable();
     }
     let child = cmd.spawn().context("spawning the daemon")?;
