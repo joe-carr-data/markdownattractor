@@ -368,9 +368,10 @@ fn spawn_detached(root: &Path, log_dir: &Path) -> anyhow::Result<u32> {
     {
         use std::os::windows::process::CommandExt;
         // A hidden console of its own, not none: with `DETACHED_PROCESS` the daemon had no
-        // console, so every console program it starts (`claude.exe` per summary, `git`)
-        // got a new, visible window. A hidden console is inherited by those children.
-        // Its own console and process group also keep Ctrl-C here from reaching it.
+        // console, so every console program it started (`claude.exe` per summary, `git`)
+        // got a new, visible window. An unflagged child now inherits the hidden console by
+        // default; `claude` and `git` also pass `CREATE_NO_WINDOW` themselves. Its own
+        // console and process group keep Ctrl-C in this terminal from reaching it.
         const CREATE_NEW_PROCESS_GROUP: u32 = 0x0000_0200;
         cmd.creation_flags(mda_core::CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP);
         make_std_handles_non_inheritable();
